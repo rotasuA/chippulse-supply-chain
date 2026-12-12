@@ -1,0 +1,7 @@
+event_id,event_date,country_or_corridor,event_type,severity_score,description
+EVT-01,2025-02-10,China,Export Control,4.5,Tightened licensing on specialty substrate & rare mineral exports
+EVT-02,2025-04-18,Taiwan,Port Congestion,4.0,Typhoon & berth backlog at major semiconductor export terminals
+EVT-03,2025-07-05,Red Sea / Suez,Maritime Chokepoint,5.0,Vessel rerouting around Cape of Good Hope increasing ocean transit times
+EVT-04,2025-09-12,United States,Tariff Shift,3.8,Updated customs duty rules on select electronics & industrial imports
+EVT-05,2025-11-20,South Korea,Factory / Power Disruption,3.5,Grid voltage dip & fab maintenance slowdown affecting memory shipments
+EVT-06,2026-01-15,Germany,Port Congestion,3.2,Winter rail/port bottleneck delaying European industrial & auto parts

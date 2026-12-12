@@ -1,0 +1,197 @@
+{
+  "name": "ChipPulse Dark Bento v2",
+  "dataColors": [
+    "#38BDF8",
+    "#F97316",
+    "#22C55E",
+    "#A855F7",
+    "#FACC15",
+    "#EC4899"
+  ],
+  "background": "#0B1120",
+  "foreground": "#F8FAFC",
+  "tableAccent": "#F97316",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#1E293B" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#334155" } },
+            "radius": 10
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontColor": { "solid": { "color": "#F8FAFC" } },
+            "fontSize": 12
+          }
+        ],
+        "categoryAxis": [
+          {
+            "labelColor": { "solid": { "color": "#94A3B8" } },
+            "titleColor": { "solid": { "color": "#CBD5E1" } }
+          }
+        ],
+        "valueAxis": [
+          {
+            "labelColor": { "solid": { "color": "#94A3B8" } },
+            "titleColor": { "solid": { "color": "#CBD5E1" } },
+            "gridlineColor": { "solid": { "color": "#334155" } }
+          }
+        ],
+        "legend": [
+          {
+            "labelColor": { "solid": { "color": "#CBD5E1" } },
+            "titleColor": { "solid": { "color": "#F8FAFC" } }
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "color": { "solid": { "color": "#F8FAFC" } }
+          }
+        ],
+        "categoryLabels": [
+          {
+            "color": { "solid": { "color": "#94A3B8" } }
+          }
+        ],
+        "outline": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "slicer": {
+      "*": {
+        "header": [
+          {
+            "fontColor": { "solid": { "color": "#F8FAFC" } }
+          }
+        ],
+        "items": [
+          {
+            "fontColor": { "solid": { "color": "#F8FAFC" } },
+            "background": { "solid": { "color": "#0F172A" } },
+            "outlineColor": { "solid": { "color": "#334155" } }
+          }
+        ]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "columnHeaders": [
+          {
+            "fontColor": { "solid": { "color": "#F8FAFC" } },
+            "backColor": { "solid": { "color": "#0F172A" } }
+          }
+        ],
+        "values": [
+          {
+            "fontColorPrimary": { "solid": { "color": "#F8FAFC" } },
+            "backColorPrimary": { "solid": { "color": "#1E293B" } },
+            "fontColorSecondary": { "solid": { "color": "#E2E8F0" } },
+            "backColorSecondary": { "solid": { "color": "#172033" } }
+          }
+        ],
+        "total": [
+          {
+            "fontColor": { "solid": { "color": "#F8FAFC" } },
+            "backColor": { "solid": { "color": "#0F172A" } }
+          }
+        ],
+        "grid": [
+          {
+            "gridHorizontalColor": { "solid": { "color": "#334155" } },
+            "gridVerticalColor": { "solid": { "color": "#334155" } }
+          }
+        ]
+      }
+    },
+    "shape": {
+      "*": {
+        "fill": [
+          {
+            "fillColor": { "solid": { "color": "#0F172A" } }
+          }
+        ],
+        "outline": [
+          {
+            "lineColor": { "solid": { "color": "#334155" } }
+          }
+        ],
+        "background": [
+          {
+            "show": false
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "pageNavigator": {
+      "*": {
+        "fill": [
+          {
+            "$id": "default",
+            "fillColor": { "solid": { "color": "#1E293B" } }
+          },
+          {
+            "$id": "selected",
+            "fillColor": { "solid": { "color": "#F97316" } }
+          }
+        ],
+        "text": [
+          {
+            "$id": "default",
+            "fontColor": { "solid": { "color": "#CBD5E1" } }
+          },
+          {
+            "$id": "selected",
+            "fontColor": { "solid": { "color": "#FFFFFF" } }
+          }
+        ],
+        "background": [
+          {
+            "show": false
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "textbox": {
+      "*": {
+        "background": [
+          {
+            "show": false
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+hs_code,component_name,criticality_tier,avg_shelf_life_days,dual_sourcing_feasibility
+8542.31,Advanced Logic & AI Chips,Tier 1 - Critical,365,Low
+8542.32,Memory Modules (HBM / DRAM),Tier 1 - Critical,270,Low
+2804.69,High-Purity Silicon Wafers,Tier 1 - Critical,180,Low
+2825.90,Gallium & Germanium Substrates,Tier 2 - High,240,Very Low
+2804.29,Specialty Neon & Noble Gases,Tier 2 - High,150,Very Low
+8541.40,Photovoltaic & Power Semis,Tier 2 - High,365,Moderate
+8532.24,MLCC Ceramic Capacitors,Tier 3 - Essential,540,High
+8504.40,Precision Power Converters,Tier 3 - Essential,450,Moderate

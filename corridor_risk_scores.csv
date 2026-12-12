@@ -1,0 +1,38 @@
+corridor,origin_country,dest_country,total_shipments,total_declared_usd,avg_transit_days,std_transit_days,iqr_transit_days,avg_landed_cost_kg,disruption_rate_pct,transit_cv,disruption_z,risk_tier
+Taiwan -> Germany,Taiwan,Germany,314,168670936.76,20.91,12.74,23.0,602.93,35.35,0.61,2.2,High Risk - Bottleneck
+Taiwan -> United States,Taiwan,United States,657,309025178.09,21.33,11.58,18.0,570.36,34.09,0.54,2.09,High Risk - Bottleneck
+China -> Germany,China,Germany,243,131499822.93,20.19,12.24,22.5,620.68,31.69,0.61,1.88,High Risk - Bottleneck
+China -> United States,China,United States,438,233889781.27,19.53,12.08,20.75,669.17,27.63,0.62,1.52,High Risk - Bottleneck
+Germany -> Japan,Germany,Japan,56,35797031.86,17.27,9.73,17.0,592.28,21.43,0.56,0.97,High Risk - Bottleneck
+India -> United States,India,United States,143,77129190.51,21.36,12.03,18.5,628.56,19.58,0.56,0.8,High Risk - Bottleneck
+China -> Taiwan,China,Taiwan,129,55300203.73,16.87,10.0,19.0,581.94,19.38,0.59,0.78,High Risk - Bottleneck
+Germany -> United States,Germany,United States,241,118731652.72,19.29,9.98,16.0,493.26,19.09,0.52,0.76,High Risk - Bottleneck
+Taiwan -> India,Taiwan,India,232,102863812.51,19.02,10.24,18.0,506.87,18.97,0.54,0.75,High Risk - Bottleneck
+Germany -> India,Germany,India,76,31136338.85,19.04,11.53,16.0,570.53,18.42,0.61,0.7,High Risk - Bottleneck
+China -> South Korea,China,South Korea,125,46642978.31,17.29,9.96,19.0,586.61,17.6,0.58,0.62,Moderate - Watch
+Taiwan -> South Korea,Taiwan,South Korea,126,59514093.23,19.84,10.11,16.5,550.56,17.46,0.51,0.61,Moderate - Watch
+Vietnam -> United States,Vietnam,United States,125,52654076.43,18.64,11.94,21.0,569.05,16.8,0.64,0.55,Moderate - Watch
+India -> Germany,India,Germany,60,37199045.74,18.03,12.1,23.0,570.81,16.67,0.67,0.54,High Risk - Bottleneck
+Germany -> Taiwan,Germany,Taiwan,38,12270855.61,20.08,9.08,13.25,566.0,15.79,0.45,0.46,Moderate - Watch
+China -> India,China,India,214,108291594.73,18.35,10.37,19.0,578.25,14.95,0.56,0.39,Moderate - Watch
+Taiwan -> Japan,Taiwan,Japan,203,87490350.46,18.66,10.76,19.0,538.83,13.79,0.58,0.29,Moderate - Watch
+Vietnam -> Germany,Vietnam,Germany,89,40106653.0,18.38,11.52,21.0,488.89,13.48,0.63,0.26,Moderate - Watch
+China -> Japan,China,Japan,159,53483501.54,17.89,10.17,17.0,500.33,12.58,0.57,0.18,Moderate - Watch
+Germany -> South Korea,Germany,South Korea,42,18100750.24,16.05,10.72,19.0,502.43,7.14,0.67,-0.31,High Risk - Bottleneck
+South Korea -> United States,South Korea,United States,493,197865844.19,17.77,9.46,17.0,525.67,0.0,0.53,-0.94,Low Risk - Resilient
+Japan -> United States,Japan,United States,360,143364485.21,17.97,9.76,19.0,514.99,0.0,0.54,-0.94,Low Risk - Resilient
+South Korea -> Germany,South Korea,Germany,234,129600786.82,17.91,9.43,17.75,561.47,0.0,0.53,-0.94,Low Risk - Resilient
+South Korea -> India,South Korea,India,189,86853769.66,16.79,10.03,18.0,585.62,0.0,0.6,-0.94,Moderate - Watch
+Japan -> India,Japan,India,114,75919927.59,18.96,9.48,16.25,520.27,0.0,0.5,-0.94,Low Risk - Resilient
+Japan -> Germany,Japan,Germany,139,72122117.47,17.83,9.66,17.0,566.7,0.0,0.54,-0.94,Low Risk - Resilient
+South Korea -> Japan,South Korea,Japan,144,63960835.94,17.02,9.9,18.5,520.03,0.0,0.58,-0.94,Moderate - Watch
+South Korea -> Taiwan,South Korea,Taiwan,106,42760572.39,15.89,9.7,17.75,462.74,0.0,0.61,-0.94,Moderate - Watch
+Japan -> Taiwan,Japan,Taiwan,57,41985257.07,15.51,10.0,18.0,569.73,0.0,0.64,-0.94,Moderate - Watch
+Japan -> South Korea,Japan,South Korea,77,36163420.53,16.77,9.39,16.0,529.27,0.0,0.56,-0.94,Moderate - Watch
+Vietnam -> South Korea,Vietnam,South Korea,49,30571759.18,19.51,9.02,11.0,574.44,0.0,0.46,-0.94,Low Risk - Resilient
+Vietnam -> India,Vietnam,India,65,24638112.23,17.0,10.43,18.0,439.17,0.0,0.61,-0.94,Moderate - Watch
+India -> Japan,India,Japan,30,19021939.19,17.87,10.6,20.5,451.72,0.0,0.59,-0.94,Moderate - Watch
+Vietnam -> Japan,Vietnam,Japan,61,17051773.28,15.34,9.39,18.0,560.74,0.0,0.61,-0.94,Moderate - Watch
+Vietnam -> Taiwan,Vietnam,Taiwan,34,14066788.95,16.59,10.45,17.0,529.1,0.0,0.63,-0.94,Moderate - Watch
+India -> South Korea,India,South Korea,24,11443075.25,17.17,9.96,17.75,656.41,0.0,0.58,-0.94,Moderate - Watch
+India -> Taiwan,India,Taiwan,20,6218985.82,18.15,10.54,17.25,499.09,0.0,0.58,-0.94,Moderate - Watch
